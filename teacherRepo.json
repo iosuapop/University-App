@@ -1,0 +1,20 @@
+[
+ {
+  "id": 1,
+  "name": "Andrei Serban",
+  "email": "andrei.serban@uni.ro",
+  "department": "Computer Science"
+ },
+ {
+  "id": 2,
+  "name": "Maria Ionescu",
+  "email": "maria.ionescu@uni.ro",
+  "department": "Mathematics"
+ },
+ {
+  "id": 3,
+  "name": "Radu Georgescu",
+  "email": "radu.georgescu@uni.ro",
+  "department": "Informatics"
+ }
+]

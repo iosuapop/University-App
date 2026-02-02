@@ -1,0 +1,15 @@
+[
+ {
+  "id": 1,
+  "name": "Logica Computationala",
+  "credits": 6,
+  "listTeachers": {
+   "professor": [
+    1
+   ],
+   "associate": [],
+   "lecturer": [],
+   "assistant": []
+  }
+ }
+]

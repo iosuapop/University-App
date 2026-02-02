@@ -1,0 +1,72 @@
+[
+ {
+  "id": 1,
+  "name": "Ana Popescu",
+  "email": "ana.popescu@student.uni.ro",
+  "year_of_study": 2,
+  "field": "CS"
+ },
+ {
+  "id": 2,
+  "name": "Mihai Ionescu",
+  "email": "mihai.ionescu@student.uni.ro",
+  "year_of_study": 3,
+  "field": "CS"
+ },
+ {
+  "id": 3,
+  "name": "Elena Marin",
+  "email": "elena.marin@student.uni.ro",
+  "year_of_study": 1,
+  "field": "IT"
+ },
+ {
+  "id": 4,
+  "name": "Vlad Dumitru",
+  "email": "vlad.dumitru@student.uni.ro",
+  "year_of_study": 2,
+  "field": "IT"
+ },
+ {
+  "id": 5,
+  "name": "Ioana Radu",
+  "email": "ioana.radu@student.uni.ro",
+  "year_of_study": 3,
+  "field": "Math"
+ },
+ {
+  "id": 6,
+  "name": "Paul Stoica",
+  "email": "paul.stoica@student.uni.ro",
+  "year_of_study": 2,
+  "field": "CS"
+ },
+ {
+  "id": 7,
+  "name": "Daria Enache",
+  "email": "daria.enache@student.uni.ro",
+  "year_of_study": 1,
+  "field": "CS"
+ },
+ {
+  "id": 8,
+  "name": "Alexandru Negru",
+  "email": "alexandru.negru@student.uni.ro",
+  "year_of_study": 3,
+  "field": "IT"
+ },
+ {
+  "id": 10,
+  "name": "Cristian Voicu",
+  "email": "cristian.voicu@student.uni.ro",
+  "year_of_study": 1,
+  "field": "CS"
+ },
+ {
+  "id": 11,
+  "name": "Pop Iosua",
+  "email": "pop.iosua@student.uni.ro",
+  "year_of_study": 1,
+  "field": "CS"
+ }
+]

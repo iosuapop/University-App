@@ -1,0 +1,86 @@
+[
+ {
+  "id": 1,
+  "id_enrollment": 1,
+  "grade": 10,
+  "date": "28-01-2025"
+ },
+ {
+  "id": 2,
+  "id_enrollment": 2,
+  "grade": 7,
+  "date": "21-01-2025"
+ },
+ {
+  "id": 3,
+  "id_enrollment": 3,
+  "grade": 2,
+  "date": "21-01-2025"
+ },
+ {
+  "id": 4,
+  "id_enrollment": 4,
+  "grade": 10,
+  "date": "10-01-2025"
+ },
+ {
+  "id": 5,
+  "id_enrollment": 5,
+  "grade": 6,
+  "date": "21-01-2025"
+ },
+ {
+  "id": 6,
+  "id_enrollment": 6,
+  "grade": 9,
+  "date": "10-01-2025"
+ },
+ {
+  "id": 7,
+  "id_enrollment": 8,
+  "grade": 10,
+  "date": "21-01-2025"
+ },
+ {
+  "id": 8,
+  "id_enrollment": 9,
+  "grade": 10,
+  "date": "10-01-2025"
+ },
+ {
+  "id": 9,
+  "id_enrollment": 10,
+  "grade": 5,
+  "date": "21-01-2025"
+ },
+ {
+  "id": 10,
+  "id_enrollment": 11,
+  "grade": 6,
+  "date": "10-01-2025"
+ },
+ {
+  "id": 11,
+  "id_enrollment": 12,
+  "grade": 6,
+  "date": "21-01-2025"
+ },
+ {
+  "id": 12,
+  "id_enrollment": 13,
+  "grade": 8,
+  "date": "10-01-2025"
+ },
+ {
+  "id": 14,
+  "id_enrollment": 16,
+  "grade": 3,
+  "date": "10-01-2025"
+ },
+ {
+  "id": 15,
+  "id_enrollment": 17,
+  "grade": 5,
+  "date": "21-01-2025"
+ }
+]

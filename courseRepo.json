@@ -1,0 +1,28 @@
+[
+ {
+  "id": 1,
+  "name": "Algorithms",
+  "credits": 6,
+  "listTeachers": {
+   "professor": [
+    1
+   ],
+   "associate": [],
+   "lecturer": [],
+   "assistant": []
+  }
+ },
+ {
+  "id": 2,
+  "name": "Databases",
+  "credits": 5,
+  "listTeachers": {
+   "professor": [],
+   "associate": [],
+   "lecturer": [],
+   "assistant": [
+    2
+   ]
+  }
+ }
+]
