@@ -1,102 +1,106 @@
 # UniManagementSystem
 
 ## General Description
-UniManagementSystem is a modular Python application designed to manage a simplified university system. The application handles essential academic entities such as students, teachers, courses, enrollments, and grades, providing full CRUD operations, data validation, entity relationships, and persistence using JSON files.
+**UniManagementSystem** is a modular Python application for managing a simplified university system.  
+It includes students, teachers, courses, enrollments, and grades with full CRUD, strict validation, and persistence using JSON files.
 
-The project simulates real university workflows: assigning teachers to courses, enrolling students, grading academic performance, and generating relevant statistics.
+---
 
 ## Project Objectives
-- Modeling relationships between academic entities
-- Implementing a multi-entity CRUD system
-- Managing relational data without using a database
-- Strict validation of user input
-- Data persistence and synchronization
-- Code structuring for scalability
+- Model relationships between academic entities  
+- Implement a multi-entity CRUD system  
+- Manage relational data without a database  
+- Enforce strict input validation  
+- Persist and synchronize data  
+- Scalable and maintainable code  
+
+---
+
+## Architecture
+
+**Layered Architecture**:
+
+**Domain Layer** – defines entities and rules, no persistence logic  
+**Repository Layer** – in-memory storage, CRUD, JSON persistence  
+**Service Layer** – business logic, coordinates repositories  
+**UI Layer** – console menus, input/output handling  
+
+---
 
 ## Managed Entities
 
-### Student
-- Unique ID  
-- Full name  
-- Email  
-- Year of study  
-- Specialization  
+**Student**  
+`ID`, `Full name`, `Email`, `Year of study`, `Specialization`  
 
-### Teacher
-- Unique ID  
-- Full name  
-- Institutional email  
-- Department  
+**Teacher**  
+`ID`, `Full name`, `Institutional email`, `Department`  
 
-### Course
-- Unique ID  
-- Name  
-- Number of credits  
-- Assigned teachers list  
+**Course**  
+`ID`, `Name`, `Credits`, `Assigned teachers list`  
 
-### Enrollment
-- Unique ID  
-- Student ID  
-- Course ID  
-- Status (passed / failed)  
+**Enrollment**  
+`ID`, `Student ID`, `Course ID`, `Status`  
 
-### Grade
-- Unique ID  
-- Enrollment ID  
-- Grade value (1–10)  
-- Evaluation date  
+**Grade**  
+`ID`, `Enrollment ID`, `Grade value (1–10)`, `Evaluation date`  
+
+---
 
 ## Core Functionalities
 
-### Student Management
-- Add student with full validation  
-- View all students  
-- Search by ID or name  
-- Update student data  
-- Delete student with relational checks  
+**Student Management**  
+- Add / View / Search / Update / Delete  
+- Check relational integrity  
 
-### Teacher Management
-- Add teacher  
-- Assign / unassign teacher to courses  
-- View teachers and taught courses  
-- Update teacher information  
+**Teacher Management**  
+- Add / Assign / Unassign / View / Update  
 
-### Course Management
-- Create course with credits  
-- Assign responsible teacher  
-- View available courses  
-- Delete course only if no active enrollments exist  
+**Course Management**  
+- Create / Assign teacher / View / Delete if no active enrollments  
 
-### Student Enrollment
-- Enroll student in a course  
-- Prevent duplicate enrollments  
-- List students enrolled in a course  
-- Withdraw student from a course  
+**Enrollment**  
+- Enroll / Withdraw / Prevent duplicates / List students per course  
 
-### Grade Management
-- Assign grades to enrolled students  
-- Update existing grades  
-- View grades per student or course  
-- Calculate GPA per student  
+**Grade Management**  
+- Assign / Update / View / Calculate GPA  
 
-## Statistics and Reports
-- Average GPA per student  
-- Average grade per course  
-- Number of students enrolled per course  
-- Teachers and teaching workload  
-- Grade distribution  
+**Statistics**  
+- Average GPA per student / Average grade per course / Number of students per course / Teachers’ workload / Grade distribution  
+
+---
 
 ## Main Menu
 - Hierarchical menu (Students / Teachers / Courses / Grades / Enrollments / Statistics)  
 - Main loop with submenus  
-- Handling of invalid input  
+- Handles invalid input gracefully  
+
+---
 
 ## Data Persistence
-Separate JSON files are used:
-- students.json  
-- teachers.json  
-- courses.json  
-- enrollments.json  
-- grades.json  
+JSON files:  
+`students.json`, `teachers.json`, `courses.json`, `enrollments.json`, `grades.json`  
+> Automatically synchronized after each modification
 
-Data is automatically synchronized after each modification.
+---
+
+## Technologies
+- Python 3.10  
+- JSON  
+- Object-Oriented Programming (OOP)  
+- Layered architecture  
+- Type hints (`typing`)  
+- Exception handling  
+
+---
+
+## How to Run
+
+```bash
+# Clone the repository
+git clone https://github.com/your-username/UniManagementSystem.git
+
+# Navigate to project directory
+cd UniManagementSystem
+
+# Run the application
+python main.py
